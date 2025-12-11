@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+        <!-- Tailwind CSS Link -->
+    <!--usar Tailwind, un framework CSS que te permite trabajar con clases ya preparadas (como flex, text-center, bg-blue-500, etc).
+
+Básicamente te evita escribir CSS desde cero, pero te deja personalizar todo.-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.0.1/tailwind.min.css">
+
+    <!-- Fontawesome Link 
+    usar íconos-->
+    <link href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+    rel="stylesheet">
+
+</head>
+
+        <body class="bg-gray-200">
+    <nav class="flex py-5 bg-blue-500 text-white px-24">
+    <div class="w-1/2 px-12 mr-auto">
+    <p class="text-2xl font-bold">Mi aplicación CRUD</p>
+    </div>
+    <ul class="w-1/2 px-16 ml-auto flex justify-end pt-1">
+    <li class="nav-item px-4">
+    <a href="/tasks" class="nav-link font-semibold hover:bg-blue-700 py-3 px-4 rounded-md">Mis
+    tareas</a>
+    </li>
+    <li class="nav-item px-4">
+    <a href="/create" class="nav-link font-semibold border-2 border-white hover:text-blue-700
+    hover:bg-white py-3 px-4 rounded-md">Agregar tareas</a>
+    </li>
+    </ul>
+    </nav>
+    
+
+    <h1 class="text-center text-5xl text-gray-800 py-16">Inicio</h1>
+    <p class="text-center text-gray-800 text-3xl fontsemibold">Bienvenidos a mi aplicación</p>
+    <div class="text-center w-full my-16">
+    <a href="/tasks"
+    class="font-semibold bg-blue-500 text-xl text-white
+    hover:bg-blue-700 px-8 py-4 text-center rounded-md mx-auto">
+    Empezar
+    </a>
+    {{{body}}}
+</div>
+</body>
+</html>
